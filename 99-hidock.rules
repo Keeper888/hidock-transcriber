@@ -1,0 +1,3 @@
+# HiDock P1 USB access rule
+# Copy to /etc/udev/rules.d/ and run: sudo udevadm control --reload-rules && sudo udevadm trigger
+SUBSYSTEM=="usb", ATTR{idVendor}=="10d6", ATTR{idProduct}=="b00e", MODE="0666", GROUP="plugdev"

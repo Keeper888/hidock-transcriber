@@ -1,0 +1,4 @@
+# HiDock auto-launch rule
+# Install: sudo cp 99-hidock-autolaunch.rules /etc/udev/rules.d/ && sudo udevadm control --reload-rules
+
+SUBSYSTEM=="usb", ACTION=="add", ATTR{idVendor}=="10d6", ATTR{idProduct}=="b00e", RUN+="/home/raven/Desktop/ClaudeVault/Projects/whisper-transcribe/hidock-udev-launch.sh"

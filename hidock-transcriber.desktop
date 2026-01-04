@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=HiDock Transcriber
+Comment=Download and transcribe HiDock recordings
+Exec=/home/raven/Desktop/ClaudeVault/Projects/whisper-transcribe/hidock-transcriber.sh
+Icon=audio-recorder
+Terminal=false
+Categories=AudioVideo;Audio;Utility;
+Keywords=hidock;transcribe;whisper;audio;
+StartupNotify=true
